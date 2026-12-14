@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">ScriptWorks V2 — Utilitar tehnic Windows 11, offline și reversibil</title>
+  <meta name="description" data-i18n-content="meta.description" content="ScriptWorks V2 este un utilitar portabil Windows 11 x64 bazat pe .NET 8, WebView2 și PowerShell.">
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#download" aria-label="ScriptWorks V2">
+        <img class="brand-emblem" src="./assets/logo.svg" alt="ScriptWorks V2 emblem" width="34" height="34">
+        <span class="brand-name">ScriptWorks<span class="brand-v">V</span><span class="brand-2">2</span></span>
+        <span class="badge-arch" data-i18n="nav.badge">WIN-X64</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Navigare principală">
+          <ul class="nav-links">
+            <li><a href="#module" data-i18n="nav.modules">Module</a></li>
+            <li><a href="#siguranta" data-i18n="nav.security">Securitate &amp; Verificare</a></li>
+            <li><a href="#download" data-i18n="nav.download">Download</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ro" aria-pressed="true">RO</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="download" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="ps-eyebrow">
+            <span class="ps-prompt">PS</span>
+            <span data-i18n="hero.eyebrow">C:\ScriptWorks&gt; Utilitar portabil Windows 11</span>
+          </div>
+
+          <h1 data-i18n="hero.title">Control tehnic real pe Windows 11. Offline, verificabil și reversibil.</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            ScriptWorks V2 reunește analiza de disc, auditul de sistem/domeniu, optimizările PowerShell adaptate hardware-ului și un Carnet Service local — într-o aplicație nativă .NET 8 + WebView2, fără telemetrie.
+          </p>
+
+          <div class="hero-actions">
+            <a id="download-btn" class="btn btn-primary" href="https://github.com/sebastiankyky90/scriptworks-V2/releases/download/v3.0/ScriptWorks-v3-win-x64.zip" data-download-url="https://github.com/sebastiankyky90/scriptworks-V2/releases/download/v3.0/ScriptWorks-v3-win-x64.zip">
+              <span data-i18n="hero.cta.download">Descarcă ScriptWorks V2</span>
+            </a>
+            <a class="btn btn-secondary" href="#module">
+              <span data-i18n="hero.cta.explore">Explorează modulele</span>
+            </a>
+          </div>
+
+          <p id="release-status" class="release-status" data-i18n="hero.status.pending">
+            Release disponibil: v3.0 (ScriptWorks-v3-win-x64.zip • 68.25 MB) — verificabil SHA-256 mai jos.
+          </p>
+
+          <div class="specs-grid">
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="hero.spec.os.label">Platformă</span>
+              <span class="spec-value" data-i18n="hero.spec.os.value">Windows 11 x64</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="hero.spec.mode.label">Rulare</span>
+              <span class="spec-value" data-i18n="hero.spec.mode.value">100% Offline • Portabil</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="hero.spec.stack.label">Arhitectură</span>
+              <span class="spec-value" data-i18n="hero.spec.stack.value">C# / .NET 8 • WebView2 • PowerShell</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label" data-i18n="hero.spec.undo.label">Siguranță</span>
+              <span class="spec-value" data-i18n="hero.spec.undo.value">Snapshot pre-editare + Undo</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual-card" aria-label="Identitate vizuală ScriptWorks V2">
+          <div class="hero-visual-head">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span data-i18n="hero.visual.tag">BUILD: PORTABLE • ZERO TELEMETRY</span>
+          </div>
+          <div class="logo-stage">
+            <img src="./assets/logo.jpg" alt="ScriptWorks V2 — Automation, Scripting, DevOps" loading="eager">
+          </div>
+          <div class="hero-visual-stats">
+            <div class="visual-pill" data-i18n="hero.visual.stat1">0% Telemetrie</div>
+            <div class="visual-pill" data-i18n="hero.visual.stat2">SHA-256 Verificabil</div>
+            <div class="visual-pill" data-i18n="hero.visual.stat3">Undo 1-Click</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Modules -->
+    <section id="module" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="ps-eyebrow">
+            <span class="ps-prompt">PS &gt;</span>
+            <span data-i18n="modules.eyebrow">Get-ScriptWorksModules -Interactive</span>
+          </div>
+          <h2 data-i18n="modules.title">Patru module construite pentru diagnoză și mentenanță curată</h2>
+          <p data-i18n="modules.subtitle">Fără optimizări opace sau curățări agresive de registri. Fiecare modul arată exact ce detectează și ce modifică.</p>
+          <div class="section-hint">
+            <span>&rsaquo;</span>
+            <span data-i18n="modules.hint">Click pe oricare modul pentru a deschide previzualizarea stil aplicație</span>
+          </div>
+        </div>
+
+        <div class="modules-grid">
+          <button type="button" class="module-card" data-module="disk">
+            <div class="module-top">
+              <span class="module-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <line x1="3" y1="15" x2="21" y2="15"/>
+                  <circle cx="17" cy="17.5" r="1" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="module-index">01</span>
+            </div>
+            <h3 data-i18n="mod.disk.title">Disk Analyzer</h3>
+            <p data-i18n="mod.disk.desc">Vizualizare structurată pe directoare mari, identificare rapidă a spațiului blocat și curățare controlată a Recycle Bin și fișierelor temporare.</p>
+            <div class="module-tags">
+              <span class="chip" data-i18n="mod.disk.tag1">Hartă directoare</span>
+              <span class="chip" data-i18n="mod.disk.tag2">Curățare sigură</span>
+            </div>
+            <div class="module-cta">
+              <span data-i18n="modules.cta">Previzualizează în aplicație →</span>
+            </div>
+          </button>
+
+          <button type="button" class="module-card" data-module="audit">
+            <div class="module-top">
+              <span class="module-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </span>
+              <span class="module-index">02</span>
+            </div>
+            <h3 data-i18n="mod.audit.title">System &amp; Domain Audit</h3>
+            <p data-i18n="mod.audit.desc">Verificare rapidă a integrității Windows, serviciilor critice, politicilor locale/domeniu și stării de securitate într-un raport clar.</p>
+            <div class="module-tags">
+              <span class="chip" data-i18n="mod.audit.tag1">SFC / DISM / Servicii</span>
+              <span class="chip" data-i18n="mod.audit.tag2">Politici locale &amp; AD</span>
+            </div>
+            <div class="module-cta">
+              <span data-i18n="modules.cta">Previzualizează în aplicație →</span>
+            </div>
+          </button>
+
+          <button type="button" class="module-card" data-module="opt">
+            <div class="module-top">
+              <span class="module-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="4" y1="6" x2="20" y2="6"/>
+                  <circle cx="9" cy="6" r="2" fill="currentColor"/>
+                  <line x1="4" y1="12" x2="20" y2="12"/>
+                  <circle cx="15" cy="12" r="2" fill="currentColor"/>
+                  <line x1="4" y1="18" x2="20" y2="18"/>
+                  <circle cx="11" cy="18" r="2" fill="currentColor"/>
+                </svg>
+              </span>
+              <span class="module-index">03</span>
+            </div>
+            <h3 data-i18n="mod.opt.title">Adaptive Optimization Hub</h3>
+            <p data-i18n="mod.opt.desc">Profile PowerShell adaptate hardware-ului (desktop sau laptop), cu aplicare granulară, snapshot automat și revenire completă.</p>
+            <div class="module-tags">
+              <span class="chip" data-i18n="mod.opt.tag1">Profile hardware</span>
+              <span class="chip" data-i18n="mod.opt.tag2">Reversibil / Undo</span>
+            </div>
+            <div class="module-cta">
+              <span data-i18n="modules.cta">Previzualizează în aplicație →</span>
+            </div>
+          </button>
+
+          <button type="button" class="module-card" data-module="service">
+            <div class="module-top">
+              <span class="module-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 4h11l3 3v13H5z"/>
+                  <line x1="9" y1="10" x2="15" y2="10"/>
+                  <line x1="9" y1="14" x2="15" y2="14"/>
+                  <line x1="9" y1="18" x2="13" y2="18"/>
+                </svg>
+              </span>
+              <span class="module-index">04</span>
+            </div>
+            <h3 data-i18n="mod.service.title">Carnet Service</h3>
+            <p data-i18n="mod.service.desc">Jurnal local al tuturor intervențiilor, stării inițiale și modificărilor aplicate — util pentru trasabilitate și suport tehnic.</p>
+            <div class="module-tags">
+              <span class="chip" data-i18n="mod.service.tag1">Istoric local</span>
+              <span class="chip" data-i18n="mod.service.tag2">Export raport</span>
+            </div>
+            <div class="module-cta">
+              <span data-i18n="modules.cta">Previzualizează în aplicație →</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlighted Security, Verification & Reversibility -->
+    <section id="siguranta" class="section trust-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="ps-eyebrow">
+            <span class="ps-prompt">PS &gt;</span>
+            <span data-i18n="sec.eyebrow">Test-Integrity -Offline -Reversible</span>
+          </div>
+          <h2 data-i18n="sec.title">Securitate, Verificare &amp; Reversibilitate</h2>
+          <p data-i18n="sec.subtitle">Un utilitar care atinge setări de Windows trebuie să fie verificabil înainte de rulare și complet reversibil după rulare.</p>
+        </div>
+
+        <div class="trust-pillars">
+          <article class="trust-card">
+            <h3 data-i18n="sec.p1.title">100% Offline &amp; Fără Telemetrie</h3>
+            <p data-i18n="sec.p1.desc">Executabil portabil care rulează local. Nu colectează date despre sistem, nu instalează servicii rezidente ascunse și nu necesită cont.</p>
+            <div class="trust-meta" data-i18n="sec.p1.meta">Zero trafic ascuns • Fără installer invaziv</div>
+          </article>
+
+          <article class="trust-card trust-card--featured">
+            <h3 data-i18n="sec.p2.title">Reversibilitate (Undo Garantat)</h3>
+            <p data-i18n="sec.p2.desc">Înainte de orice modificare în Optimization Hub, ScriptWorks salvează starea anterioară local, astfel încât poți reveni curat oricând.</p>
+            <div class="undo-flow">
+              <span class="undo-step" data-i18n="sec.p2.step1">01 Snapshot</span>
+              <span class="undo-arrow" aria-hidden="true">&rarr;</span>
+              <span class="undo-step" data-i18n="sec.p2.step2">02 Aplicare</span>
+              <span class="undo-arrow" aria-hidden="true">&rarr;</span>
+              <span class="undo-step undo-step--gold" data-i18n="sec.p2.step3">03 Revert 1-click</span>
+            </div>
+          </article>
+
+          <article class="trust-card">
+            <h3 data-i18n="sec.p3.title">Transparență &amp; Jurnal Local</h3>
+            <p data-i18n="sec.p3.desc">Comenzile PowerShell și rezultatele lor sunt trasabile local în Carnet Service — vezi exact ce a fost verificat sau schimbat.</p>
+            <div class="trust-meta" data-i18n="sec.p3.meta">Auditabil local • Control total la utilizator</div>
+          </article>
+        </div>
+
+        <!-- PowerShell SHA-256 Verification Console -->
+        <div class="ps-console" aria-label="Consolă verificare SHA-256">
+          <div class="ps-console-bar">
+            <div class="ps-console-title">
+              <span class="ps-prompt">&gt;_</span>
+              <span data-i18n="sec.console.title">Windows PowerShell — Verificare Integritate SHA-256</span>
+            </div>
+            <span class="ps-console-badge" data-i18n="sec.console.subtitle">Validează arhiva descărcată înainte de rulare</span>
+          </div>
+
+          <div class="ps-console-body">
+            <div class="console-row">
+              <span class="console-label" data-i18n="sec.console.cmd.label">1. Rulează în PowerShell în folderul arhivei descărcate:</span>
+              <div class="console-line">
+                <code id="ps-command-text" class="console-code"><span class="tok-prompt">PS &gt; </span><span class="tok-cmd">Get-FileHash</span> .\ScriptWorks-v3-win-x64.zip <span class="tok-param">-Algorithm</span> SHA256</code>
+                <button type="button" class="btn-copy" id="copy-cmd-btn" data-copy-target="Get-FileHash .\ScriptWorks-v3-win-x64.zip -Algorithm SHA256" data-i18n="sec.console.copy.cmd">Copiază comanda</button>
+              </div>
+            </div>
+
+            <div class="console-row">
+              <span class="console-label" data-i18n="sec.console.hash.label">2. Compară rezultatul cu hash-ul oficial SHA-256 al release-ului:</span>
+              <div class="console-line">
+                <code id="sha256-hash-value" class="console-code tok-hash" data-i18n="sec.console.hash.placeholder">37DAFFD07B25B1F862408EF44F9DB67E2CED3E1656D46F25CDA903D158342D88</code>
+                <button type="button" class="btn-copy" id="copy-hash-btn" data-copy-element="sha256-hash-value" data-i18n="sec.console.copy.hash">Copiază hash</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical FAQ -->
+        <h3 class="faq-heading" data-i18n="sec.faq.title">Întrebări tehnice frecvente</h3>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="sec.faq.q1">De ce poate apărea avertizarea Windows SmartScreen la prima rulare?</summary>
+            <p data-i18n="sec.faq.a1">Build-urile independente fără certificat EV costisitor declanșează implicit avertizarea Windows Defender SmartScreen până acumulează reputație. Verifică întotdeauna integritatea arhivei prin SHA-256 în PowerShell înainte de lansare.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="sec.faq.q2">Necesită drepturi de Administrator?</summary>
+            <p data-i18n="sec.faq.a2">Analiza de bază și consultarea jurnalului nu impun modificări de sistem. Pentru auditul complet al serviciilor/politicilor și aplicarea sau revert-ul optimizărilor PowerShell, Windows solicită elevare UAC.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="sec.faq.q3">Pot anula optimizările dacă nu observ un beneficiu pe configurația mea?</summary>
+            <p data-i18n="sec.faq.a3">Da. Fiecare profil aplicat creează în prealabil un snapshot local al valorilor modificate, iar revenirea la starea inițială se face din același modul, cu înregistrare în Carnet Service.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.left">ScriptWorks V2 — Pagină statică de prezentare (v0.4-deploy).</span>
+      <span data-i18n="footer.right">Arhitectură statică offline-friendly • Release-uri binare separate.</span>
+    </div>
+  </footer>
+
+  <!-- App-Window Interactive Module Preview Modal -->
+  <div id="module-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-window-title" hidden>
+    <div class="app-window">
+      <div class="app-titlebar">
+        <div class="app-titlebar-left">
+          <img src="./assets/logo.svg" alt="" width="22" height="22">
+          <span id="modal-window-title" class="app-window-title">ScriptWorks V2</span>
+          <span class="demo-pill" data-i18n="modal.badge">Previzualizare • Date demo</span>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" data-i18n-aria="modal.close" aria-label="Închide previzualizarea">&times;</button>
+      </div>
+
+      <div class="app-tabs" role="tablist" aria-label="Module ScriptWorks">
+        <button type="button" class="app-tab" role="tab" data-tab="disk" data-i18n="modal.tab.disk">01 Disk Analyzer</button>
+        <button type="button" class="app-tab" role="tab" data-tab="audit" data-i18n="modal.tab.audit">02 System &amp; Domain Audit</button>
+        <button type="button" class="app-tab" role="tab" data-tab="opt" data-i18n="modal.tab.opt">03 Optimization Hub</button>
+        <button type="button" class="app-tab" role="tab" data-tab="service" data-i18n="modal.tab.service">04 Carnet Service</button>
+      </div>
+
+      <div id="modal-body" class="app-body"></div>
+
+      <div class="app-footer">
+        <span data-i18n="modal.footer.note">Simulare vizuală cu date demonstrative — structură pregătită pentru capturi reale din assets/screenshots/.</span>
+        <span>WebView2 / .NET 8 UI</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/i18n.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

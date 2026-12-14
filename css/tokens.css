@@ -1,0 +1,49 @@
+:root {
+  /* PowerShell Deep Navy Surfaces */
+  --bg-base: #041226;
+  --bg-elevated: #071c38;
+  --bg-card: #0a2346;
+  --bg-card-hover: #0e2e59;
+  --bg-terminal: #030d1c;
+  --bg-glass: rgba(5, 20, 42, 0.84);
+
+  /* Borders */
+  --border-subtle: rgba(56, 189, 248, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.38);
+  --border-gold: rgba(250, 204, 21, 0.42);
+
+  /* Typography Colors */
+  --text-primary: #eef6ff;
+  --text-secondary: #aec5e2;
+  --text-muted: #7694b8;
+
+  /* PowerShell Brand Accents */
+  --ps-cyan: #22c1ff;
+  --ps-cyan-bright: #60dcff;
+  --ps-blue: #0f76d8;
+  --ps-gold: #facc15;
+  --ps-gold-soft: rgba(250, 204, 21, 0.12);
+  --ps-cyan-soft: rgba(34, 193, 255, 0.12);
+
+  /* Status Colors */
+  --status-ok: #34d399;
+  --status-ok-bg: rgba(52, 211, 153, 0.13);
+  --status-warn: #fbbf24;
+  --status-warn-bg: rgba(251, 191, 36, 0.14);
+  --status-info: #38bdf8;
+  --status-info-bg: rgba(56, 189, 248, 0.14);
+
+  /* Fonts */
+  --font-sans: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: "Cascadia Code", "Cascadia Mono", Consolas, "Courier New", monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow-card: 0 12px 32px rgba(2, 9, 20, 0.45);
+  --shadow-modal: 0 28px 80px rgba(0, 5, 14, 0.78);
+
+  /* Layout */
+  --container-max: 1140px;
+}

@@ -1,0 +1,11 @@
+# Arhive si binare (se publica exclusiv in GitHub Releases)
+*.zip
+*.exe
+*.msi
+*.7z
+*.rar
+
+# Fisiere temporare OS
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="ScriptWorks V2 Emblem">
+  <defs>
+    <linearGradient id="swCyan" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38d4ff"/>
+      <stop offset="55%" stop-color="#1794eb"/>
+      <stop offset="100%" stop-color="#0b55b8"/>
+    </linearGradient>
+    <linearGradient id="swGold" x1="34" y1="18" x2="48" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" fill="#061830" stroke="url(#swCyan)" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M16 24 L32 14 L46 22" stroke="#56dcff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 32 L16 42 L26 48 L32 42 L38 48 L48 42 L48 26" stroke="url(#swCyan)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 25 L28 30 L22 35" stroke="#38d4ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="28" y1="36" x2="34" y2="36" stroke="#38d4ff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M35 20 L46 29 L35 38 L39 29 Z" fill="url(#swGold)"/>
+</svg>
