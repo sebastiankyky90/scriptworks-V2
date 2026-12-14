@@ -24,6 +24,7 @@
             <li><a href="#module" data-i18n="nav.modules">Module</a></li>
             <li><a href="#siguranta" data-i18n="nav.security">Securitate &amp; Verificare</a></li>
             <li><a href="#download" data-i18n="nav.download">Download</a></li>
+            <li><a href="#sprijin" class="nav-link-subtle" data-i18n="nav.support">Coffee &amp; Feedback</a></li>
           </ul>
         </nav>
 
@@ -298,11 +299,93 @@
         </div>
       </div>
     </section>
+
+    <!-- Coffee & Feedback Combined Pill -->
+    <section id="sprijin" class="section support-section" aria-labelledby="support-coffee-title">
+      <div class="container">
+        <div class="ps-eyebrow">
+          <span class="ps-prompt">PS &gt;</span>
+          <span data-i18n="support.eyebrow">Support-ScriptWorks -Coffee -Feedback</span>
+        </div>
+
+        <div class="support-pill">
+          <div class="support-col support-col--coffee">
+            <div class="support-head">
+              <span class="support-badge support-badge--gold" data-i18n="support.coffee.badge">CONTRIBUȚIE OPȚIONALĂ</span>
+              <h2 id="support-coffee-title" class="support-title">
+                <svg class="support-icon support-icon--gold" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                  <line x1="6" y1="2" x2="6" y2="5"/>
+                  <line x1="10" y1="2" x2="10" y2="5"/>
+                  <line x1="14" y1="2" x2="14" y2="5"/>
+                </svg>
+                <span data-i18n="support.coffee.title">Donează o cafea</span>
+              </h2>
+            </div>
+
+            <p class="support-desc" data-i18n="support.coffee.desc">ScriptWorks V2 este un proiect independent, gratuit și fără reclame. Dacă ți-a economisit timp, poți susține dezvoltarea viitoarelor versiuni.</p>
+
+            <div class="support-box">
+              <div class="support-field">
+                <span class="support-label" data-i18n="support.coffee.beneficiary.label">Beneficiar</span>
+                <span class="support-value">Chihaia Alexandru - Sebastian</span>
+              </div>
+
+              <div class="support-field">
+                <span class="support-label" data-i18n="support.coffee.iban.label">IBAN</span>
+                <div class="support-code-row">
+                  <code id="iban-display" class="support-code support-code--gold">RO16 RZBR 0000 0600 1448 4824</code>
+                  <button type="button" class="btn-copy" id="copy-iban-btn" data-copy-target="RO16RZBR0000060014484824" data-i18n="support.coffee.copy">Copiază IBAN</button>
+                </div>
+              </div>
+            </div>
+
+            <p class="support-note" data-i18n="support.coffee.currency">Orice monedă este acceptată — banca face conversia automat.</p>
+          </div>
+
+          <div class="support-col support-col--feedback">
+            <div class="support-head">
+              <span class="support-badge support-badge--cyan" data-i18n="support.feedback.badge">FEEDBACK DIRECT</span>
+              <h2 class="support-title">
+                <svg class="support-icon support-icon--cyan" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M22 6l-10 7L2 6"/>
+                </svg>
+                <span data-i18n="support.feedback.title">HELP ME TO IMPROVE</span>
+              </h2>
+            </div>
+
+            <p class="support-desc" data-i18n="support.feedback.desc">Ai găsit un bug sau ai o idee practică? Trimite un email scurt și include:</p>
+
+            <ul class="support-checklist">
+              <li data-i18n="support.feedback.item1">Modulul + eroarea întâlnită (sau un screenshot)</li>
+              <li data-i18n="support.feedback.item2">Sistemul tău (Windows 11 desktop sau laptop)</li>
+              <li data-i18n="support.feedback.item3">Ce funcție ai vrea adăugată în versiunea următoare</li>
+            </ul>
+
+            <div class="support-box">
+              <div class="support-field">
+                <span class="support-label" data-i18n="support.feedback.email.label">Adresă feedback</span>
+                <div class="support-code-row">
+                  <code id="feedback-email-text" class="support-code support-code--cyan">JS required</code>
+                  <button type="button" class="btn-copy" id="copy-email-btn" data-copy-element="feedback-email-text" data-i18n="support.feedback.copy">Copiază email</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="support-actions">
+              <a id="feedback-mailto-btn" class="btn btn-primary btn-sm" href="#sprijin" data-i18n="support.feedback.mailto">Trimite feedback</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span data-i18n="footer.left">ScriptWorks V2 — Pagină statică de prezentare (v0.4-deploy).</span>
+      <span data-i18n="footer.left">ScriptWorks V2 — Pagină statică de prezentare (v0.5).</span>
       <span data-i18n="footer.right">Arhitectură statică offline-friendly • Release-uri binare separate.</span>
     </div>
   </footer>

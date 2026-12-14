@@ -39,6 +39,26 @@
     return "ro";
   }
 
+  function getFeedbackEmail() {
+    var userPart = ["sebastian", "kyky90"].join(".");
+    var domainPart = ["gmail", "com"].join(".");
+    return userPart + String.fromCharCode(64) + domainPart;
+  }
+
+  function updateFeedbackLinks() {
+    var email = getFeedbackEmail();
+    var emailEl = document.getElementById("feedback-email-text");
+    if (emailEl) {
+      emailEl.textContent = email;
+    }
+    var mailtoBtn = document.getElementById("feedback-mailto-btn");
+    if (mailtoBtn) {
+      var subj = encodeURIComponent(t("support.feedback.mail.subject"));
+      var body = encodeURIComponent(t("support.feedback.mail.body"));
+      mailtoBtn.setAttribute("href", "mailto:" + email + "?subject=" + subj + "&body=" + body);
+    }
+  }
+
   function applyTranslations() {
     document.documentElement.lang = currentLang;
     document.title = t("meta.title");
@@ -61,6 +81,8 @@
       btn.classList.toggle("is-active", isCurrent);
       btn.setAttribute("aria-pressed", isCurrent ? "true" : "false");
     });
+
+    updateFeedbackLinks();
 
     if (activeModule) {
       renderModalContent(activeModule);

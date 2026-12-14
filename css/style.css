@@ -1140,6 +1140,195 @@ button {
   color: var(--text-muted);
 }
 
+/* Subtle Support Link in Topbar */
+.nav-links a.nav-link-subtle {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  padding: 0.22rem 0.68rem;
+  background: rgba(3, 13, 28, 0.55);
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.nav-links a.nav-link-subtle:hover {
+  color: var(--ps-gold);
+  border-color: var(--border-gold);
+  background: var(--ps-gold-soft);
+}
+
+/* Coffee & Feedback Combined Pill */
+.support-section {
+  padding: 2.6rem 0 2.2rem;
+  scroll-margin-top: 84px;
+}
+
+.support-pill {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: linear-gradient(135deg, rgba(10, 35, 70, 0.92) 0%, rgba(5, 20, 42, 0.96) 100%);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.support-col {
+  padding: 1.55rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.support-col--coffee {
+  background: radial-gradient(circle at 0% 0%, rgba(250, 204, 21, 0.08) 0%, transparent 60%);
+}
+
+.support-col--feedback {
+  border-left: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at 100% 0%, rgba(34, 193, 255, 0.09) 0%, transparent 60%);
+}
+
+.support-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.support-badge {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+}
+
+.support-badge--gold {
+  color: var(--ps-gold);
+  background: var(--ps-gold-soft);
+  border: 1px solid var(--border-gold);
+}
+
+.support-badge--cyan {
+  color: var(--ps-cyan-bright);
+  background: var(--ps-cyan-soft);
+  border: 1px solid var(--border-strong);
+}
+
+.support-title {
+  margin: 0;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.support-icon {
+  flex-shrink: 0;
+}
+
+.support-icon--gold { color: var(--ps-gold); }
+.support-icon--cyan { color: var(--ps-cyan-bright); }
+
+.support-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.support-box {
+  background: var(--bg-terminal);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.support-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.support-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.support-value {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.support-code-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.support-code {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.support-code--gold { color: var(--ps-gold); }
+.support-code--cyan { color: var(--ps-cyan-bright); }
+
+.support-note {
+  margin: auto 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.support-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.42rem;
+}
+
+.support-checklist li {
+  position: relative;
+  padding-left: 1.05rem;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.support-checklist li::before {
+  content: ">";
+  position: absolute;
+  left: 0;
+  color: var(--ps-gold);
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.btn-sm {
+  padding: 0.56rem 1.05rem;
+  font-size: 0.86rem;
+}
+
 /* Footer */
 .site-footer {
   padding: 2rem 0 2.5rem;
@@ -1169,6 +1358,15 @@ button {
   .trust-pillars {
     grid-template-columns: 1fr;
   }
+
+  .support-pill {
+    grid-template-columns: 1fr;
+  }
+
+  .support-col--feedback {
+    border-left: 0;
+    border-top: 1px solid var(--border-subtle);
+  }
 }
 
 @media (max-width: 720px) {
@@ -1177,8 +1375,23 @@ button {
     padding: 0.65rem 0;
   }
 
+  .nav-wrap {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
   .nav-links {
-    gap: 0.85rem;
+    flex-wrap: wrap;
+    gap: 0.65rem 0.85rem;
+  }
+
+  .support-col {
+    padding: 1.25rem 1.15rem;
+  }
+
+  .support-code-row {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .modules-grid {
