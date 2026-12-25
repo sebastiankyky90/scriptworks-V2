@@ -1417,3 +1417,5 @@ button {
     align-items: flex-start;
   }
 }
+.android-only { display: none; }
+body.is-android .android-only { display: inline-flex; }

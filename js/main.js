@@ -376,6 +376,19 @@
       if (ev.key === "Escape") closeModal();
     });
 
+    var isAndroid = /Android/i.test(navigator.userAgent || "");
+    try { if (new URLSearchParams(window.location.search).get("android") === "1") isAndroid = true; } catch (e) {}
+    if (isAndroid) document.body.classList.add("is-android");
+
+    var optiBtn = document.getElementById("download-optidocs-android-btn");
+    if (optiBtn) {
+      optiBtn.addEventListener("click", function (ev) {
+        var url = (optiBtn.getAttribute("data-download-url") || "").trim();
+        if (url) optiBtn.setAttribute("href", url);
+        else ev.preventDefault();
+      });
+    }
+
     var dlBtn = document.getElementById("download-btn");
     var statusEl = document.getElementById("release-status");
     if (dlBtn) {
